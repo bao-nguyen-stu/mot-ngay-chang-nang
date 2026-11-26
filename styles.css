@@ -1,0 +1,512 @@
+html,
+body {
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-image: url("assets/PaperBackground.jpeg");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  font-family: "Kodchasan", sans-serif;
+}
+
+/* Anchor container for all absolute divs and text */
+.content {
+  position: relative;
+  width: 100%;
+  height: 260vw; /* Adjust total height to fit all stacked/overlapped sections */
+  background: transparent;
+}
+
+.scene {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  background-position: 50% 50%;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+
+#CuaSo1 {
+  top: 5vw;
+  height: 40vw;
+  background-image: url("assets/CuaSo1.png");
+  background-position: 50% 50%;
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+
+
+#ban {
+  top: 32vw;
+  width: 100vw;
+  height: 50vw;
+  background-image: url("assets/ban.png");
+  background-position: 50% 50%;
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: 2;
+}
+
+#VoiKhoc {
+  top: 82vw;
+  height: 40vw;
+  background-image: url("assets/VoiKhoc.png");
+  background-position: 50% 50%;
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: 3;
+}
+
+#OngBa {
+  top: 128vw;
+  height: 45vw;
+  background-image: url("assets/OngBa.png");
+  background-position: 50% 50%;
+  z-index: 4;
+}
+
+#xuanSection {
+  top: 168vw;
+  height: 60vw;
+  background-image: url("assets/Xuan.png");
+  background-position: 50% 50%;
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: 5;
+}
+
+#Chan {
+  top: 230vw;
+  height: 40vw;
+  background-image: url("assets/Chan.png");
+  background-position: 50% 50%;
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: 3;
+}
+
+#Song {
+  top: 280vw;
+  height: 40vw;
+  background-image: url("assets/Song.png");
+  background-position: 50% 50%;
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+#NgatHuong {
+  top: 320vw;
+  height: 40vw;
+  background-image: url("assets/NgatHuong.png");
+  background-position: 50% 50%;
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+#CuaSo2 {
+  top: 380vw;
+  height: 40vw;
+  background-image: url("assets/CuaSo2.png");
+  background-position: 50% 50%;
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+#ban2 {
+  top: 407vw;
+  width: 100vw;
+  height: 50vw;
+  background-image: url("assets/ban.png");
+  background-position: 50% 50%;
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: 2;
+}
+
+#Ho {
+  top: 450vw;
+  left: -10vw; 
+  height: 40vw;
+  background-image: url("assets/ho.png");
+  background-position: -5vw center; 
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+#Tho {
+  top: 470vw;
+  left: 7vw; 
+  height: 40vw;
+  background-image: url("assets/tho.png");
+  background-position: 7vw center; 
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+#NgatHuong2 {
+  top: 520vw;
+  height: 40vw;
+  background-image: url("assets/NgatHuong2.png");
+  background-position: 50% 50%;
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+#SuyNghi {
+  top: 560vw;
+  height: 40vw;
+  z-index: 1;
+}
+
+#NghenhNgang {
+  top: 595vw;
+  left: 12vw; 
+  height: 40vw;
+  background-image: url("assets/NghenhNgang.png");
+  background-position: 12vw center; 
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+#Dieu {
+  top: 640vw;
+  width: 100%;
+  height: 90vw;
+  overflow: hidden;
+  z-index: 1; /* Index 1: Troi.png */
+  background-image: url("assets/Troi.png");
+  background-position: top center;
+  background-size: 130% auto; 
+  background-repeat: no-repeat;
+}
+
+#Dieu::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("assets/VoiThay.png");
+  background-repeat: no-repeat;
+  background-position: center calc(100% + 20px);
+  background-size: 100vw auto;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.kite {
+  position: absolute;
+  aspect-ratio: 1 / 1;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  pointer-events: auto;
+  transform: translate(0px, 0px);
+  transition: transform 0.25s ease-out;
+  will-change: transform;
+}
+
+.kite[data-type="dieu1"] {
+  background-image: url("assets/Dieu1.png");
+  z-index: 2;
+}
+
+.kite[data-type="dieu2"] {
+  background-image: url("assets/Dieu2.png");
+  z-index: 3;
+}
+
+#Rua {
+  top: 730vw;
+  left: 15vw; 
+  height: 40vw;
+  background-image: url("assets/Rua.png");
+  background-position: 15vw center; 
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+#NghenhNgang2 {
+  top: 775vw;
+  left: 3vw; 
+  height: 40vw;
+  background-image: url("assets/NghenhNgang2.png");
+  background-position: 0vw center; 
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+#CuaSo3 {
+  top: 820vw;
+  height: 40vw;
+  background-image: url("assets/CuaSo3.png");
+  background-position: 50% 50%;
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+#ban3 {
+  top: 847vw;
+  width: 100vw;
+  height: 50vw;
+  background-image: url("assets/ban.png");
+  background-position: 50% 50%;
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: 2;
+}
+
+
+.Heading {
+  position: absolute;
+  font-family: "Amatic SC", sans-serif;
+  font-weight: 700;
+  font-size: clamp(2rem, 4.5vw, 5rem);
+  line-height: 1;
+  color: #421f05;
+  pointer-events: none;
+  z-index: 10;
+}
+
+#mot {
+  top: 31%;
+  left: 42%;
+}
+
+#ngay {
+  top: 44%;
+  left: 41.8%;
+}
+
+#chang {
+  top: 44%;
+  left: 50.3%;
+}
+
+#nang {
+  top: 61%;
+  left: 50.3%;
+}
+
+#phao {
+  top: 63%;
+  left: 40.3%;
+  transform:scale(0.6);
+}
+
+#visual{
+  top: 47.3%;
+  left: 41%;
+  color:#370021;
+  transform:scale(0.6);
+}
+
+#name {
+  top: 62%;
+  left: 42.3%;
+  color:#370021;
+}
+
+
+
+.BodyText,
+.BodyText2 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(88%, 850px);
+  max-width: 100%;
+  text-align: center;
+  font-family: "Kodchasan", sans-serif;
+  font-weight: 500;
+  font-size: clamp(1rem, 1.3vw, 1.4rem);
+  line-height: 1.45;
+  z-index: 10;
+}
+
+.BodyText {
+  top: 42%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-1deg);
+}
+
+/* Individual Text Positions inside their respective .scene div */
+#VoiKhocText1, #ChanText1 {
+  top: 27%;
+  left: 67%;
+}
+
+#VoiKhocText2, #ChanText2 {
+  top: 76%;
+  left: 32%;
+}
+
+#OngBaText1 {
+  top: 78%;
+  left: 25%;
+}
+
+#OngBaText2 {
+  top: 83%;
+  left: 25%;
+}
+
+#seasonText {
+  top: 50%;
+  left: 50%;
+}
+
+#XuanText {
+  top: 85%;
+  left: 50%;
+}
+
+#SongText1 {
+  top: 10%;
+  left: 50%;
+}
+
+#SongText2 {
+  top: 15%;
+  left: 50%;
+}
+
+#NgatHuongText1 {
+  top: 20%;
+  left: 30%;
+}
+
+#NgatHuongText2 {
+  top: 80%;
+  left: 70%;
+}
+
+#HoText1 {
+  top: 40%;
+  left: 60%;
+}
+
+#HoText2 {
+  top: 45%;
+  left: 65%;
+}
+
+#ThoText1 {
+  top: 50%;
+  left: 67%;
+}
+
+#ThoText2 {
+  top: 55%;
+  left: 72%;
+}
+
+#NgatHuong2Text1 {
+  top: 15%;
+  left: 50%;
+}
+
+#NgatHuong2Text2 {
+  top: 20%;
+  left: 50%;
+}
+
+#SuyNghiText1 {
+  top: 50%;
+  left: 50%;
+}
+
+#SuyNghiText2 {
+  top: 55%;
+  left: 50%;
+}
+
+#NghenhNgangText1 {
+  top: 25%;
+  left: 15%;
+}
+
+#NghenhNgangText2 {
+  top: 30%;
+  left: 15%;
+}
+
+#NghenhNgangText3 {
+  top: 35%;
+  left: 15%;
+}
+
+#NghenhNgangText4 {
+  top: 40%;
+  left: 15%;
+}
+
+#RuaText1 {
+  top: 40%;
+  left: 15%;
+}
+
+#RuaText2 {
+  top: 45%;
+  left: 15%;
+}
+
+#RuaText3 {
+  top: 50%;
+  left: 15%;
+}
+
+#RuaText4 {
+  top: 55%;
+  left: 15%;
+}
+
+#NghenhNgang2Text1 {
+  top: 20%;
+  left: 70%;
+}
+
+#NghenhNgang2Text2 {
+  top: 25%;
+  left: 70%;
+}
+
+#NghenhNgang2Text3 {
+  top: 30%;
+  left: 70%;
+}
+
+#NghenhNgang2Text4 {
+  top: 35%;
+  left: 70%;
+}
+
+#voiOverlay {
+  position: absolute;
+  top: 4.5%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  z-index: 12;
+  pointer-events: auto;
+  cursor: pointer;
+}
